@@ -25,6 +25,6 @@ B4  Web Scraper Agent
 
 I direct these builds with AI as my pair programmer. I pick the problem, set the requirements, run the evaluations, and make every release call.
 
-**Looking at:** test and integration, reliability and quality, solutions and implementation, technical program management. Drones and autonomy, space, tech, gaming.
+**Looking at:** systems, integration and test, solutions, and technical program work on products that ship. Space, drones and autonomy, comms and intel systems, tech, gaming.
 
 [Portfolio](https://senseinate.github.io) | [LinkedIn](https://www.linkedin.com/in/n-bienvenu/)
