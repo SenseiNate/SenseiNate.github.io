@@ -1,6 +1,6 @@
 ## Nathan Bienvenu
 
-Systems engineer. Test, reliability, integration.
+Systems engineer. Integration, test and technical programs.
 
 ```
 SIDE A
